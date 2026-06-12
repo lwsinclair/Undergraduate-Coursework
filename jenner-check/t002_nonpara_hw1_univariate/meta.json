@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_nonpara_hw1_univariate",
+  "source_file": "SAS-Coursework/NonParaHW1.sas",
+  "source_blob_sha": "",
+  "source_commit": "5370c084565a9d435036786a27657ab504997060",
+  "tier": "real_data",
+  "notes": "Nonparametric HW1 from Korosteleva textbook: PROC UNIVARIATE on stock price differences and PROC NPAR1WAY Wilcoxon rank-sum tests. All data inline. Dropped EXACT option to avoid long runtime."
+}

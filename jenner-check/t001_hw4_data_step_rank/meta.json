@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hw4_data_step_rank",
+  "source_file": "SAS-Coursework/HW4.sas",
+  "source_blob_sha": "",
+  "source_commit": "5370c084565a9d435036786a27657ab504997060",
+  "tier": "real_data",
+  "notes": "HW4 DATA step exercises: date-based tracking data merge (problems 14.6) and inventory price update merge (14.10). All data inline. Dropped PROC RANK GROUP= problem as it uses a SAS 9.4 option not yet supported."
+}

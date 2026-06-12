@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_nonpara_hw4_lifetest",
+  "source_file": "SAS-Coursework/NonParaHW4.sas",
+  "source_blob_sha": "",
+  "source_commit": "5370c084565a9d435036786a27657ab504997060",
+  "tier": "real_data",
+  "notes": "Nonparametric HW4: PROC UNIVARIATE jackknife CI (8.1), PROC LIFETEST Kaplan-Meier (6.2), PROC PHREG Cox model on US presidents lifespan data (6.5). All data inline."
+}

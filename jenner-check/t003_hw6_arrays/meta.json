@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_hw6_arrays",
+  "source_file": "SAS-Coursework/HW6.sas",
+  "source_blob_sha": "",
+  "source_commit": "5370c084565a9d435036786a27657ab504997060",
+  "tier": "real_data",
+  "notes": "HW6 array processing exercises: Celsius conversion (15.2), sentinel missing-value replacement (15.3), minutes-to-hours conversion (15.8). All data inline. PROC PRINT results."
+}

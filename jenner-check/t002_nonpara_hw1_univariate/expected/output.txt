@@ -1,0 +1,115 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Diff
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       -0.637500    Sum Observations           -6.375000
+Std Deviation               0.906094    Variance                    0.821007
+Skewness                   -0.239619    Kurtosis                   -0.711643
+Uncorrected SS             11.453125    Corrected SS                7.389062
+Coeff Variation          -142.132445    Std Error Mean              0.286532
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -0.637500  Std Deviation  0.906094
+Median    -0.687500  Variance       0.821007
+Mode      -1.250000  Range          2.875000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -2.250000
+1%          -2.250000
+5%          -2.250000
+10%         -1.750000
+25% Q1      -1.250000
+50% Median  -0.687500
+75% Q3       0.125000
+90%          0.500000
+95%          0.625000
+99%          0.625000
+100% Max     0.625000
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     -2.250000  Value     -0.375000
+Value     -1.250000  Value     -0.125000
+Value     -1.250000  Value      0.125000
+Value     -1.250000  Value      0.375000
+Value     -1.000000  Value      0.625000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         -2.224880931  0.053139016
+Sign                       -2   0.34375
+Signed Rank               -35  0.074461733
+
+                              The NPAR1WAY Procedure                              
+                  Wilcoxon Scores (Rank Sums) for Variable Days                   
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+Tx              10        55.0000            90.0000           10.1400      5.5000
+Cx               7        98.0000            63.0000           10.1400     14.0000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square        11.9149
+DF                      1
+Pr > Chi-Square    0.0006
+P Value            0.0006
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  55.0000
+Expected Under H0                  90.0000
+Std Dev Under H0                   10.1396
+Z                                  -3.4518
+Two-Sided Pr > |Z|                  0.0006
+P Value                             0.0006
+Exact Two-Sided Pr >= |S - Mean|    <.0001
+
+                              The NPAR1WAY Procedure                              
+                  Wilcoxon Scores (Rank Sums) for Variable Score                  
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+Tx               5        19.0000            27.5000            4.7900      3.8000
+Cx               5        36.0000            27.5000            4.7900      7.2000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         3.1527
+DF                      1
+Pr > Chi-Square    0.0758
+P Value            0.0758
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  19.0000
+Expected Under H0                  27.5000
+Std Dev Under H0                    4.7871
+Z                                  -1.7756
+Two-Sided Pr > |Z|                  0.0758
+P Value                             0.0758
+Exact Two-Sided Pr >= |S - Mean|    0.0950
+

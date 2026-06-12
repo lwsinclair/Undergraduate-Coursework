@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_linear_regression_mock",
+  "source_file": "SAS-LinearRegression/SAS-Project-Code.sas",
+  "source_blob_sha": "",
+  "source_commit": "5370c084565a9d435036786a27657ab504997060",
+  "tier": "real_data",
+  "notes": "Group project PROC REG/GLM analysis predicting PS_HAM27 psychiatric symptom score. External libname replaced with 15-row mock dataset matching the variable structure (PS_HAM27, PS_HAM17, ZM0, PSBDI, PSGSI, HAM27, BDI, GSI, M0ASIPS)."
+}

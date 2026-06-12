@@ -1,0 +1,88 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA TEMP
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote TEMP (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mi
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote mi (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from temp.
+NOTE: Wrote temp (15 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=mi
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from mi.
+NOTE: Wrote mi (15 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA BOTH
+
+NOTE: Stream 1 processed 15 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 15 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote BOTH (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=BOTH
+
+NOTE: PROC PRINT completed: 15 observations printed, 2 variables
+NOTE: DATA PRICES
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote PRICES (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA upPRICES
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote upPRICES (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=PRICES
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 7 rows from PRICES.
+NOTE: Wrote PRICES (7 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=upPRICES
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from upPRICES.
+NOTE: Wrote upPRICES (4 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA newPRICES
+
+NOTE: Stream 1 processed 7 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote newPRICES (7 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=newPRICES
+
+NOTE: PROC PRINT completed: 7 observations printed, 3 variables
